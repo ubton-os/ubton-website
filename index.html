@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ubton OS — a lean Ubuntu for 1 GB machines</title>
+  <meta name="description" content="Ubton OS is a lean Ubuntu 24.04 LTS derivative with an IceWM desktop and tuned Firefox, built to run on 1 GB of RAM and a spinning disk.">
+  <meta name="theme-color" content="#10231f">
+  <meta property="og:title" content="Ubton OS — a lean Ubuntu for 1 GB machines">
+  <meta property="og:description" content="IceWM desktop, tuned Firefox, Calamares installer, no snapd. Ubuntu 24.04 LTS underneath.">
+  <meta property="og:image" content="assets/social-card.png">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/ubton-logo-256.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top">
+      <img src="assets/ubton-logo.svg" alt="" width="28" height="28">
+      <span>Ubton OS</span>
+    </a>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#download">Download</a>
+      <a href="#docs">Docs</a>
+      <a href="https://github.com/ubton-os">GitHub</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">Ubton OS 1.0.0 “Feather”</p>
+        <h1>A full desktop that fits in 1&nbsp;GB.</h1>
+        <p class="lede">
+          A lean Ubuntu 24.04 LTS derivative with an IceWM desktop, tuned
+          Firefox and a real installer. Built for old laptops and spinning
+          disks — without the snap stack or the background noise.
+        </p>
+        <div class="actions">
+          <a class="button primary" href="https://github.com/ubton-os/ubton/releases/latest">Download the ISO</a>
+          <a class="button ghost" href="#docs">Read the docs</a>
+        </div>
+        <p class="meta">amd64 · BIOS and UEFI · 8 GB disk · no snapd</p>
+      </div>
+      <div class="hero-art">
+        <img src="assets/wallpaper.jpg" alt="Ubton OS wallpaper" width="640" height="360">
+      </div>
+    </section>
+
+    <section id="features" class="features">
+      <h2>Small on purpose</h2>
+      <div class="grid">
+        <article>
+          <h3>Light desktop</h3>
+          <p>IceWM, tint2, PCManFM and rofi. The session idles in a fraction
+             of the memory a modern shell needs, and every piece is a normal
+             Ubuntu package.</p>
+        </article>
+        <article>
+          <h3>Firefox that behaves</h3>
+          <p>Mozilla’s official build with two content processes, a 32 MB
+             memory cache, telemetry off, tracking protection on and a pinned
+             uBlock Origin.</p>
+        </article>
+        <article>
+          <h3>Memory first</h3>
+          <p>zram swap, earlyoom and tuned sysctls. When a tab runs away,
+             the browser dies instead of the desktop.</p>
+        </article>
+        <article>
+          <h3>Kind to old disks</h3>
+          <p>BFQ on rotational media, <code>noatime</code> mounts and a capped
+             journal. Fewer wake-ups, less spin-up, longer life.</p>
+        </article>
+        <article>
+          <h3>Honest installer</h3>
+          <p>Calamares with the Ubton theme. It removes the live stack from
+             the target and leaves a normal Ubuntu system underneath.</p>
+        </article>
+        <article>
+          <h3>Ubuntu by nature</h3>
+          <p>24.04 LTS, the GA 6.8 kernel, security updates through
+             <code>unattended-upgrades</code>. Familiar tools, smaller frame.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="specs">
+      <h2>What you get</h2>
+      <table>
+        <tbody>
+          <tr><th>Base</th><td>Ubuntu 24.04 LTS (noble), GA kernel 6.8, amd64</td></tr>
+          <tr><th>Desktop</th><td>IceWM + tint2 + PCManFM + rofi + LightDM</td></tr>
+          <tr><th>Browser</th><td>Mozilla <code>.deb</code> Firefox, policies, uBlock Origin</td></tr>
+          <tr><th>Memory</th><td>zram swap, earlyoom, tuned sysctls, 32 MB journal</td></tr>
+          <tr><th>Disk</th><td>BFQ for HDDs, <code>noatime</code>, fstrim for SSDs</td></tr>
+          <tr><th>Installer</th><td>Calamares, live-only, removed from the target</td></tr>
+          <tr><th>Minimum</th><td>1 GB RAM, 8 GB disk, x86-64</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="download" class="download">
+      <h2>Download</h2>
+      <p>The current release is <strong>1.0.0 “Feather”</strong> for amd64.</p>
+      <div class="actions">
+        <a class="button primary" href="https://github.com/ubton-os/ubton/releases/latest">Get the latest ISO</a>
+        <a class="button ghost" href="https://github.com/ubton-os/ubton/releases">All releases</a>
+      </div>
+      <p class="meta">
+        Verify the download with the <code>.sha256</code> file published next
+        to the ISO. Secure Boot must be disabled in 1.0.
+      </p>
+    </section>
+
+    <section id="docs" class="docs">
+      <h2>Documentation</h2>
+      <div class="grid links">
+        <a href="https://github.com/ubton-os/ubton/blob/main/docs/ARCHITECTURE.md">
+          <h3>Architecture</h3>
+          <p>Boot chain, package graph and the memory budget.</p>
+        </a>
+        <a href="https://github.com/ubton-os/ubton/blob/main/docs/BUILDING.md">
+          <h3>Building</h3>
+          <p>Build the ISO from source in Docker.</p>
+        </a>
+        <a href="https://github.com/ubton-os/ubton/blob/main/docs/RELEASES.md">
+          <h3>Releases</h3>
+          <p>Versioning and the release checklist.</p>
+        </a>
+        <a href="https://github.com/ubton-os/ubton/issues">
+          <h3>Support</h3>
+          <p>Report a bug or ask a question.</p>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <img src="assets/ubton-logo.svg" alt="" width="22" height="22">
+      <span>Ubton OS</span>
+    </div>
+    <p>
+      Code MIT · artwork CC BY-SA 4.0 · built on Ubuntu.
+      <a href="https://github.com/ubton-os/ubton/blob/main/PRIVACY.md">Privacy</a> ·
+      <a href="https://github.com/ubton-os/ubton/blob/main/TRADEMARK.md">Trademark</a>
+    </p>
+  </footer>
+</body>
+</html>
